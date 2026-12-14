@@ -1,0 +1,11 @@
+<ActionBar class="action-bar" title="Detalle">
+  <NavigationButton text="Tareas" android.systemIcon="ic_menu_back" (tap)="onBackTap()"></NavigationButton>
+</ActionBar>
+
+<StackLayout class="page__content p-20" *ngIf="task">
+  <Image src="res://ic_tasks" width="72" height="72"></Image>
+  <Label class="h2 text-center m-t-10" [text]="task.title" textWrap="true"></Label>
+  <Label class="body m-t-10" [text]="task.description" textWrap="true"></Label>
+  <Label class="body m-t-10" [text]="task.done ? 'Estado: hecha' : 'Estado: pendiente'"></Label>
+  <Button class="-primary m-t-20" [text]="task.done ? 'Marcar pendiente' : 'Marcar hecha'" (tap)="onToggleTap()"></Button>
+</StackLayout>

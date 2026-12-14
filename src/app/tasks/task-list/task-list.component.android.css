@@ -1,0 +1,8 @@
+/* Estilos de la lista de tareas para Android */
+.tasks__message { margin: 12 16; color: #00796B; }
+.tasks__form { margin: 0 16 8 16; }
+.tasks__button { background-color: #00796B; color: white; border-radius: 4; padding: 0 12; }
+.tasks__item { margin: 6 12; padding: 16; border-width: 1; border-color: #00796B; border-radius: 4; }
+.tasks__title { font-size: 16; vertical-align: center; }
+.tasks__title--done { text-decoration: line-through; opacity: 0.6; }
+.tasks__status { color: #00796B; font-size: 13; vertical-align: center; margin-left: 8; }

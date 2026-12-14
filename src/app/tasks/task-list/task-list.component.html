@@ -1,0 +1,31 @@
+<ActionBar class="action-bar">
+  <NavigationButton visibility="hidden"></NavigationButton>
+  <GridLayout columns="50, *">
+    <Label class="action-bar-title" text="Tareas" colSpan="2"></Label>
+
+    <Label class="fas" text="&#xf0c9;" (tap)="onDrawerButtonTap()"></Label>
+  </GridLayout>
+</ActionBar>
+
+<GridLayout rows="auto, auto, *" class="page__content">
+  <Label row="0" class="tasks__message" [text]="platformMessage" textWrap="true"></Label>
+
+  <GridLayout row="1" columns="*, auto" class="tasks__form">
+    <TextField col="0" hint="Nueva tarea" [(ngModel)]="newTitle" (returnPress)="onAddTap()"></TextField>
+    <Button col="1" class="tasks__button" text="Agregar" (tap)="onAddTap()"></Button>
+  </GridLayout>
+
+  <ScrollView row="2">
+    <StackLayout>
+      <GridLayout
+        *ngFor="let task of taskService.tasks()"
+        columns="*, auto"
+        class="tasks__item"
+        (tap)="onTaskTap(task)"
+      >
+        <Label col="0" class="tasks__title" [class.tasks__title--done]="task.done" [text]="task.title" textWrap="true"></Label>
+        <Label col="1" class="tasks__status" [text]="task.done ? 'Hecha' : 'Pendiente'"></Label>
+      </GridLayout>
+    </StackLayout>
+  </ScrollView>
+</GridLayout>

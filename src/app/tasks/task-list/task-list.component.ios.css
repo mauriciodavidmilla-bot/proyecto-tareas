@@ -1,0 +1,8 @@
+/* Estilos de la lista de tareas para iOS */
+.tasks__message { margin: 12 16; color: #3949AB; }
+.tasks__form { margin: 0 16 8 16; }
+.tasks__button { background-color: #3949AB; color: white; border-radius: 14; padding: 0 12; }
+.tasks__item { margin: 6 20; padding: 16; border-width: 1; border-color: #3949AB; border-radius: 14; }
+.tasks__title { font-size: 17; vertical-align: center; }
+.tasks__title--done { text-decoration: line-through; opacity: 0.6; }
+.tasks__status { color: #3949AB; font-size: 13; vertical-align: center; margin-left: 8; }
